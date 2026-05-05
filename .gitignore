@@ -1,0 +1,17 @@
+debug.log
+DesktopOrganizerConfig.json
+DesktopOrganizerCustomCategories.json
+DesktopOrganizerLastPositions.json
+
+debug_start.ps1
+fix_encoding.py
+rewrite_ui.ps1
+rewrite_ui.py
+test*.ps1
+
+*.tmp
+*.bak
+*.log
+__pycache__/
+.vscode/
+.idea/
